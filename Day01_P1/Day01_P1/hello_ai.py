@@ -18,7 +18,7 @@ response = client.chat.completions.create(
     messages=[
         {
             "role": "user",
-            "content": "What is Artificial Intelligence?"
+            "content": "What is Machine Learning?"
         }
     ]
 )
