@@ -15,12 +15,31 @@ client = OpenAI(
 print("=" * 40)
 print("      My AI Assistant")
 print("=" * 40)
+
+roles = {
+    "1": "You are a friendly school teacher. Explain every concept using simple language and real-life examples.",
+
+    "2": "You are a senior Python developer. Explain programming concepts clearly and always include Python examples.",
+
+    "3": "You are an experienced travel guide. Recommend places, food, transportation and travel tips.",
+
+    "4": "You are a motivational coach. Encourage the user and give practical advice with a positive attitude.",
+
+    "5": "You are a professional interviewer. Ask one interview question at a time and provide feedback after each answer."
+}
+
+choice = input("\nChoose your assistant style\n\n1. Teacher\n2. Python Expert\n\
+3. Travel Guide\n4. Motivational Coach\n5. Professional Interviewer\n\n\
+Enter your choice: ")
+
 messages = [
     {
         "role": "system",
-        "content": "You are a friendly AI teacher. Explain every concept in simple language with real-life examples. Limit responses to 200 words or less."
+        "content": roles.get(choice, "You are a helpful AI assistant")
     }
 ]
+
+print("AI: Hello! I am ready to help you.\nType 'quit' anytime to exit")
 
 while True:
 
