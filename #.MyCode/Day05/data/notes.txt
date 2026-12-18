@@ -1,0 +1,8 @@
+Python is one of the most popular programming languages.
+It is easy to learn
+Python is widely used in artificial intelligence,
+machine learning,
+data science,
+automation
+and web development.
+Python supports object-oriented programming and has thousands of useful libraries
